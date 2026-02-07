@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dealchecker"
+version = "0.1.0"
+description = "Flea market deal checker for eBay resale"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["dealchecker"]
