@@ -107,3 +107,56 @@ python -m venv .venv
 source .venv/bin/activate  # on Windows: .venv\Scripts\activate
 pip install --upgrade pip
 pip install kivy
+```
+
+Run the app:
+
+```bash
+python main.py
+```
+
+---
+
+## Run tests
+
+```bash
+pip install pytest
+pytest -q
+```
+
+---
+
+## Build for Android (Buildozer)
+
+A `buildozer.spec` is included.
+
+Typical flow (Linux environment recommended):
+
+```bash
+pip install buildozer
+buildozer -v android debug
+```
+
+This will produce an APK you can install on a device for testing.
+
+Notes:
+- Android builds require additional system dependencies (SDK, NDK, Java).
+- The `buildozer.spec` already declares `requirements = python3,kivy`.
+
+---
+
+## Roadmap ideas (optional)
+
+- Separate fields for “shipping charged” vs “shipping cost”
+- Support multiple marketplaces and fee models
+- Persist daily budget state between sessions
+- Add a history list of scanned deals
+- Add “categories” (media, toys, porcelain, electronics) with typical shipping presets
+
+---
+
+## Disclaimer
+
+This tool provides a quick estimate, not an accounting guarantee. Real profit depends on actual fees, shipping labels, packaging, returns, and market variability. Always verify assumptions for your specific eBay settings and category fee rules. It is made for fun, to support one of my hobbies.
+
+---
